@@ -1,0 +1,46 @@
+name: Build Tweak
+
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          submodules: recursive
+
+      - name: Install Theos
+        run: |
+          git clone --recursive https://github.com/theos/theos.git $HOME/theos
+          echo "THEOS=$HOME/theos" >> $GITHUB_ENV
+
+      - name: Install SDKs
+        run: |
+          rm -rf $HOME/theos/sdks
+          git clone --depth 1 https://github.com/theos/sdks.git $HOME/theos/sdks
+          ls -la $HOME/theos/sdks
+
+      - name: Build Package
+        run: |
+          export THEOS=$HOME/theos
+          
+          # Find directory containing Makefile (excluding theos dir)
+          PROJECT_DIR=$(find . -name "Makefile" -not -path "*/theos/*" -print -quit | xargs dirname)
+          
+          if [ -z "$PROJECT_DIR" ]; then
+            echo "Error: Makefile not found!"
+            ls -R
+            exit 1
+          fi
+          
+          echo "Found project in: $PROJECT_DIR"
+          cd "$PROJECT_DIR"
+          
+          make package FINALPACKAGE=1
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DeviceSpoofer-DEB
+          path: packages/*.deb
