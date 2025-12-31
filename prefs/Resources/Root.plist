@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Main Settings</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>EnableDeviceSpoofing</string>
+			<key>label</key>
+			<string>Enable Device Spoofing</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>EnableAntiJailbreak</string>
+			<key>label</key>
+			<string>Enable Anti-Jailbreak</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SafeMode</string>
+			<key>label</key>
+			<string>Safe Mode (Disable All)</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+
+        <dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Scope</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>bundle</key>
+			<string>AppList</string>
+			<key>isController</key>
+			<true/>
+			<key>label</key>
+			<string>Select Apps to Spoof</string>
+			<key>ALSettingsPath</key>
+			<string>/var/mobile/Library/Preferences/com.yourname.devicespoofer.plist</string>
+			<key>ALSettingsKeyPrefix</key>
+			<string>SpoofEnabled-</string>
+			<key>ALChangeNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Screen & Hardware Info (Deep Spoof)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofModel</string>
+			<key>label</key>
+			<string>Model (e.g. iPhone14,3)</string>
+			<key>placeholder</key>
+			<string>iPhone14,3</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofResolution</string>
+			<key>label</key>
+			<string>Resolution (e.g. 1170x2532)</string>
+            <key>placeholder</key>
+            <string>1170x2532</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofScale</string>
+			<key>label</key>
+			<string>Scale (e.g. 3.0)</string>
+            <key>placeholder</key>
+            <string>3.0</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofRegulatoryModel</string>
+			<key>label</key>
+			<string>Reg. Model (e.g. A2595)</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofRegionInfo</string>
+			<key>label</key>
+			<string>Region (e.g. MMX53CH/A)</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofSerial</string>
+			<key>label</key>
+			<string>Serial Number</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofMLB</string>
+			<key>label</key>
+			<string>MLB Serial</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+
+        <dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Network Identity</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofWifiAddress</string>
+			<key>label</key>
+			<string>WiFi MAC</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofBluetoothAddress</string>
+			<key>label</key>
+			<string>Bluetooth MAC</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+
+        <dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Component Serials</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofBatterySerial</string>
+			<key>label</key>
+			<string>Battery Serial</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofScreenSerial</string>
+			<key>label</key>
+			<string>Screen Serial</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofFrontCameraSerial</string>
+			<key>label</key>
+			<string>Front Camera Serial</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+        <dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.yourname.devicespoofer</string>
+			<key>key</key>
+			<string>SpoofRearCameraSerial</string>
+			<key>label</key>
+			<string>Rear Camera Serial</string>
+            <key>PostNotification</key>
+			<string>com.yourname.devicespoofer/ReloadPrefs</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Actions</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>respring</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+		</dict>
+        <dict>
+			<key>action</key>
+			<string>wipeKeychain</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Wipe App Keychain (Help)</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>DeviceSpoofer</string>
+</dict>
+</plist>
