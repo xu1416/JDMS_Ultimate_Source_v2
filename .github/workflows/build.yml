@@ -10,6 +10,11 @@ jobs:
         with:
           submodules: recursive
 
+      - name: Install Dependencies
+        run: |
+          brew install dpkg ldid
+          echo "Dependencies installed."
+
       - name: Install Theos
         run: |
           git clone --recursive https://github.com/theos/theos.git $HOME/theos
@@ -24,6 +29,7 @@ jobs:
       - name: Build Package
         run: |
           export THEOS=$HOME/theos
+          export THEOS_DEVICE_IP=127.0.0.1
           
           # Find directory containing Makefile (excluding theos dir)
           PROJECT_DIR=$(find . -name "Makefile" -not -path "*/theos/*" -print -quit | xargs dirname)
@@ -43,4 +49,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: DeviceSpoofer-DEB
-          path: packages/*.deb
+          path: "**/*.deb"
