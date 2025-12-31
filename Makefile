@@ -1,3 +1,4 @@
+# Support iOS 14.0 - 16.x
 TARGET := iphone:clang:latest:14.0
 ARCHS = arm64
 INSTALL_TARGET_PROCESSES = SpringBoard

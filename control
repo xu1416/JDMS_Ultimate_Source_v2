@@ -1,9 +1,9 @@
 Package: com.yourname.devicespoofer
 Name: DeviceSpoofer
 Version: 1.0.0
-Architecture: iphoneos-arm
-Description: 一款强大的设备信息伪造插件！
+Architecture: iphoneos-arm64
+Description: 一款强大的设备信息伪造插件！支持 iOS 14.0 - 16.x
 Maintainer: Your Name
 Author: Your Name
 Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, applist
+Depends: mobilesubstrate, preferenceloader, applist, firmware (>= 14.0), firmware (<< 17.0)
