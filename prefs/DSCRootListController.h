@@ -1,10 +1,6 @@
 #import <UIKit/UIKit.h>
-
-@interface PSListController : UIViewController {
-    NSMutableArray *_specifiers;
-}
-- (id)loadSpecifiersFromPlistName:(NSString *)name target:(id)target;
-@end
+#import <Preferences/PSListController.h>
+#import <Preferences/PSSpecifier.h>
 
 @interface DSCRootListController : PSListController
 @end
